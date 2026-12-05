@@ -1,0 +1,15 @@
+{
+  "config": {
+    // Long lines are fine in prose and tables.
+    "MD013": false,
+    // The landing page, header.md and footer.md are written in HTML for
+    // their layout; markdown-pages.js sanitizes it with DOMPurify.
+    "MD033": false,
+    // header.md, footer.md and home.md do not start with a Markdown heading.
+    "MD041": false,
+    // Table column alignment is not enforced.
+    "MD060": false
+  },
+  // markdown-pages.js is a git submodule with its own rules.
+  "ignores": ["lib/**"]
+}
