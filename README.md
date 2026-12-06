@@ -11,6 +11,7 @@ The site is static and built with [markdown-pages.js](https://github.com/schreib
 | File | Content |
 | :--- | :--- |
 | `home.md` | The landing page (HTML in Markdown for the layout) |
+| `home-de.md` | German version of the landing page, at `?home-de`; header and footer stay in English |
 | `header.md`, `footer.md` | Top bar and footer |
 | `index.html` | Page frame; `assets/site.js` makes `home.md` the home page, so this README stays a description of the repository |
 | `assets/site.css` | Layout and Recupero colours on top of the default styles (Pico CSS) |

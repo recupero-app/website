@@ -6,6 +6,7 @@
         <li><a href="https://github.com/recupero-app/recupero">Source code</a></li>
         <li><a href="https://github.com/recupero-app/recupero/security">Security</a></li>
         <li><a href="https://github.com/recupero-app/website">Edit this site</a></li>
+        <li><a href="?home-de" hreflang="de" lang="de">Deutsch</a></li>
     </ul>
 </div>
 

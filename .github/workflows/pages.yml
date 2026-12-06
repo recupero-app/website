@@ -33,7 +33,7 @@ jobs:
         run: |
           site="$RUNNER_TEMP/site"
           mkdir -p "$site/lib/markdown-pages"
-          cp -r index.html home.md README.md header.md footer.md LICENSE assets "$site/"
+          cp -r index.html home.md home-de.md README.md header.md footer.md LICENSE assets "$site/"
           lib=lib/markdown-pages
           cp "$lib/markdown-pages.js" "$lib/LICENSE" "$site/$lib/"
           mkdir -p "$site/$lib/assets"
