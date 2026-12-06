@@ -1,4 +1,4 @@
-<section class="hero" lang="de">
+<section class="hero">
 <p class="badge">Open Source · Self-hosted · Frühe Entwicklung</p>
 <h1 lang="en">Smart scheduling. <br><span class="accent">No cloud. No AI. No subscription.</span></h1>
 <p class="lead">Recupero ist ein selbst gehosteter, ressourcenschonender Kalenderassistent. Er soll Zeit für deine Aufgaben finden: in deinem eigenen Kalender, auf deiner eigenen Hardware und nach Regeln, die du lesen kannst.</p>
@@ -6,9 +6,9 @@
 <p class="slogan-strip"><span>Keine Cloud nötig</span> <span>Keine Telemetrie</span> <span>Keine Lizenzgebühren</span></p>
 </section>
 
-<p class="notice" lang="de"><strong>Frühes Stadium:</strong> Der Worker läuft, prüft seine Konfiguration und meldet seinen Zustand, aber er <strong>plant noch nichts ein</strong>. Die einzige veröffentlichte Version ist die Vorabversion <code>0.1.0-rc.1</code>. Funktionen, die es noch nicht gibt, sind als <span class="planned">geplant</span> markiert. <a href="." hreflang="en" lang="en">English version</a></p>
+<p class="notice"><strong>Frühes Stadium:</strong> Der Worker läuft, prüft seine Konfiguration und meldet seinen Zustand, aber er <strong>plant noch nichts ein</strong>. Die einzige veröffentlichte Version ist die Vorabversion <code>0.1.0-rc.1</code>. Funktionen, die es noch nicht gibt, sind als <span class="planned">geplant</span> markiert.</p>
 
-<section class="block" lang="de">
+<section class="block">
 <h2 id="features">Funktionen</h2>
 <p class="block-lead">Recupero ist ein einzelner, eigenständiger Worker. Was er heute kann:</p>
 <div class="cards">
@@ -24,7 +24,7 @@
 </div>
 </section>
 
-<section class="block" lang="de">
+<section class="block">
 <h2 id="how-it-works">So funktioniert’s</h2>
 <ol class="steps">
 <li><h3>Worker starten</h3><p>Starte das Container-Image mit Docker oder Podman oder führe das statische Programm aus.</p><pre><code>docker pull ghcr.io/recupero-app/recupero:0.1.0-rc.1</code></pre></li>
@@ -35,7 +35,7 @@
 <p class="block-lead">Schritt für Schritt: <a href="https://recupero-app.github.io/docs/?page=installation" hreflang="en">Installation</a> und <a href="https://recupero-app.github.io/docs/?page=configuration" hreflang="en">Konfiguration</a> in der Dokumentation (englisch).</p>
 </section>
 
-<section class="block" lang="de">
+<section class="block">
 <h2 id="faq">Häufige Fragen</h2>
 <div class="faq">
 <details open><summary>Kann ich Recupero heute schon nutzen?</summary><p>Du kannst es installieren und konfigurieren, aber es plant noch nichts ein. Verfolge die <a href="https://github.com/recupero-app/recupero/releases">Releases</a>, um zu erfahren, wann sich das ändert.</p></details>
@@ -47,7 +47,7 @@
 </div>
 </section>
 
-<section class="cta" lang="de">
+<section class="cta">
 <h2>Verfolge das Projekt</h2>
 <p>Recupero wird offen entwickelt. Fragen und Ideen sind in den Discussions willkommen, Fehler in den Issues.</p>
 <p class="actions"><a class="site-button site-button-primary" href="https://github.com/recupero-app/recupero/discussions">Zur Diskussion</a> <a class="site-button site-button-ghost" href="https://github.com/recupero-app/recupero/releases">Releases ansehen</a></p>

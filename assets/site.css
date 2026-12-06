@@ -123,6 +123,34 @@ header {
     gap: 0.6rem;
 }
 
+/* Language switch ({{languages}} in header.md): only the other language */
+.mdp-languages ul {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.mdp-languages li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.mdp-languages .mdp-languages-current {
+    display: none;
+}
+
+.mdp-languages a {
+    color: var(--text-secondary) !important;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.mdp-languages a:hover {
+    color: var(--text) !important;
+}
+
 .site-icon-button {
     width: 2.25rem;
     height: 2.25rem;

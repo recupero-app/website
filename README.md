@@ -11,9 +11,9 @@ The site is static and built with [markdown-pages.js](https://github.com/schreib
 | File | Content |
 | :--- | :--- |
 | `home.md` | The landing page (HTML in Markdown for the layout) |
-| `home-de.md` | German version of the landing page, at `?home-de`; header and footer stay in English |
+| `home-de.md`, `header-de.md`, `footer-de.md` | German translations, shown at `?lang=de` (British English is the default language) |
 | `header.md`, `footer.md` | Top bar and footer |
-| `index.html` | Page frame; `assets/site.js` makes `home.md` the home page, so this README stays a description of the repository |
+| `index.html` | Page frame; `assets/site.js` makes `home.md` the home page, so this README stays a description of the repository, and sets the languages |
 | `assets/site.css` | Layout and Recupero colours on top of the default styles (Pico CSS) |
 | `assets/fonts.css`, `assets/fonts/` | Inter and IBM Plex Mono, served from the site itself |
 | `assets/images/` | Logo and favicons |
