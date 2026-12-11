@@ -2,7 +2,7 @@
 
 **Smart scheduling. No cloud. No AI. No subscription.**
 
-This is the source of the Recupero landing page at <https://recupero-app.github.io/website/>. Recupero itself lives in [recupero-app/recupero](https://github.com/recupero-app/recupero), its documentation at <https://recupero-app.github.io/docs/>.
+This is the source of the Recupero landing page at <https://recupero.dev/>. Recupero itself lives in [recupero-app/recupero](https://github.com/recupero-app/recupero), its documentation at <https://docs.recupero.dev/>.
 
 ## How the site is built
 

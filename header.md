@@ -9,7 +9,7 @@
         <li><a href="#features">Features</a></li>
         <li><a href="#how-it-works">How it works</a></li>
         <li><a href="#faq">FAQ</a></li>
-        <li><a href="https://recupero-app.github.io/docs/">Docs</a></li>
+        <li><a href="https://docs.recupero.dev/">Docs</a></li>
     </ul>
     <span class="site-actions">
         {{languages}}
