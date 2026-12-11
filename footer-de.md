@@ -2,7 +2,7 @@
 <div class="site-footer">
     <a class="site-brand" href="?lang=de"><img src="assets/images/icon.svg" alt="" width="24" height="24"><span>Recupero</span></a>
     <ul class="site-links">
-        <li><a href="https://recupero-app.github.io/docs/" hreflang="en">Dokumentation (englisch)</a></li>
+        <li><a href="https://docs.recupero.dev/" hreflang="en">Dokumentation (englisch)</a></li>
         <li><a href="https://github.com/recupero-app/recupero">Quellcode</a></li>
         <li><a href="https://github.com/recupero-app/recupero/security">Sicherheit</a></li>
         <li><a href="https://github.com/recupero-app/website">Diese Website bearbeiten</a></li>

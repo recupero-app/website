@@ -9,7 +9,7 @@
         <li><a href="#features">Funktionen</a></li>
         <li><a href="#how-it-works">So funktioniert’s</a></li>
         <li><a href="#faq">Fragen</a></li>
-        <li><a href="https://recupero-app.github.io/docs/" hreflang="en">Doku</a></li>
+        <li><a href="https://docs.recupero.dev/" hreflang="en">Doku</a></li>
     </ul>
     <span class="site-actions">
         {{languages}}

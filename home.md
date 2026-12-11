@@ -2,7 +2,7 @@
 <p class="badge">Open source · Self-hosted · Early development</p>
 <h1>Smart scheduling. <br><span class="accent">No cloud. No AI. No subscription.</span></h1>
 <p class="lead">Recupero is a self-hosted, resource-efficient calendar assistant. It is being built to find time for your tasks in your own calendar, on your own hardware, with rules you can read.</p>
-<p class="actions"><a class="site-button site-button-primary" href="https://recupero-app.github.io/docs/">Read the documentation</a> <a class="site-button site-button-ghost" href="https://github.com/recupero-app/recupero">View the source code</a></p>
+<p class="actions"><a class="site-button site-button-primary" href="https://docs.recupero.dev/">Read the documentation</a> <a class="site-button site-button-ghost" href="https://github.com/recupero-app/recupero">View the source code</a></p>
 <p class="slogan-strip"><span>No cloud required</span> <span>No telemetry</span> <span>No licence fees</span></p>
 </section>
 
@@ -32,7 +32,7 @@
 <li><h3>Check its state</h3><p>Read <code>status.json</code> or the log to see which configuration the worker runs with.</p></li>
 <li><h3>Let it schedule <span class="planned">planned</span></h3><p>Recupero finds time for your tasks and reschedules them when plans change.</p></li>
 </ol>
-<p class="block-lead">Step by step: <a href="https://recupero-app.github.io/docs/?page=installation">Installation</a> and <a href="https://recupero-app.github.io/docs/?page=configuration">Configuration</a> in the documentation.</p>
+<p class="block-lead">Step by step: <a href="https://docs.recupero.dev/?page=installation">Installation</a> and <a href="https://docs.recupero.dev/?page=configuration">Configuration</a> in the documentation.</p>
 </section>
 
 <section class="block">
@@ -40,8 +40,8 @@
 <div class="faq">
 <details open><summary>Can I use Recupero today?</summary><p>You can install and configure it, but it does not schedule anything yet. Follow the <a href="https://github.com/recupero-app/recupero/releases">releases</a> to know when that changes.</p></details>
 <details><summary>Why no AI?</summary><p>Recupero is designed around scheduling rules you can read and check. Its decisions should be explainable, and your calendar should not become training data.</p></details>
-<details><summary>What do I need to run it?</summary><p>A Linux machine or a container host with a 64-bit x86 or ARM processor, or a 32-bit ARMv6 or ARMv7 board such as a Raspberry Pi. See <a href="https://recupero-app.github.io/docs/?page=installation">Installation</a>.</p></details>
-<details><summary>Does Recupero send data anywhere?</summary><p>No. There is no telemetry, and the worker only connects to the servers in your configuration. See <a href="https://recupero-app.github.io/docs/?page=security">Security</a>.</p></details>
+<details><summary>What do I need to run it?</summary><p>A Linux machine or a container host with a 64-bit x86 or ARM processor, or a 32-bit ARMv6 or ARMv7 board such as a Raspberry Pi. See <a href="https://docs.recupero.dev/?page=installation">Installation</a>.</p></details>
+<details><summary>Does Recupero send data anywhere?</summary><p>No. There is no telemetry, and the worker only connects to the servers in your configuration. See <a href="https://docs.recupero.dev/?page=security">Security</a>.</p></details>
 <details><summary>Which calendars does it work with?</summary><p>The configuration supports CalDAV servers. Reading tasks from CalDAV to-dos and writing events is <span class="planned">planned</span>.</p></details>
 <details><summary>Which licence does Recupero use?</summary><p>The code is licensed under the MIT Licence. The documentation and this website are licensed under CC BY 4.0.</p></details>
 </div>
