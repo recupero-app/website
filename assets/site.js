@@ -8,3 +8,9 @@ window.MarkdownPages.homeUrl = 'home.md';
 // shown with ?lang=de. The language is only taken from the URL.
 window.MarkdownPages.languages = ['en-GB', 'de'];
 window.MarkdownPages.languageNames = { 'en-GB': 'English', de: 'Deutsch' };
+
+// Names of the buttons that show a table or image enlarged; English is the
+// library's default. Each language switch loads the page anew.
+if (/^de\b/i.test(new URLSearchParams(window.location.search).get('lang') || '')) {
+	window.MarkdownPages.enlargeLabels = { table: 'Tabelle vergrößern', image: 'Bild vergrößern', close: 'Schließen' };
+}
