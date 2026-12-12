@@ -4,7 +4,7 @@
 </div>
 
 <nav class="site-bar" aria-label="Main">
-    <a class="site-brand" href="."><img src="assets/images/icon.svg" alt="" width="30" height="30"><span>Recupero</span></a>
+    <a class="site-brand" href="."><img src="assets/images/icon.svg" alt="" width="30" height="30" data-mdp-no-enlarge><span>Recupero</span></a>
     <ul class="site-links">
         <li><a href="#features">Features</a></li>
         <li><a href="#how-it-works">How it works</a></li>

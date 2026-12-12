@@ -1,6 +1,6 @@
 
 <div class="site-footer">
-    <a class="site-brand" href="."><img src="assets/images/icon.svg" alt="" width="24" height="24"><span>Recupero</span></a>
+    <a class="site-brand" href="."><img src="assets/images/icon.svg" alt="" width="24" height="24" data-mdp-no-enlarge><span>Recupero</span></a>
     <ul class="site-links">
         <li><a href="https://docs.recupero.dev/">Documentation</a></li>
         <li><a href="https://github.com/recupero-app/recupero">Source code</a></li>
